@@ -1,4 +1,4 @@
 interface:
   display_name: "乐队扒谱与 Live 工程"
-  short_description: "从录音听写多声部乐队总谱、歌词和指板谱，制作并核验 Live 工程"
+  short_description: "听写乐队总谱、歌词与指板谱，制作 Live 工程，按原曲调校音源和效果器"
   default_prompt: "用 $band-transcription 将这首歌扒成带歌词的乐队谱，生成吉他和贝斯 TAB、对照分谱与可播放的 Ableton Live 工程。"
